@@ -124,53 +124,59 @@ An AI-based safety monitoring research project focused on identifying potential 
 
 ---
 
-
-
-
 ## 05. TECHNICAL SKILLS
 
 <h3 align="center">Programming Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="45" alt="Java"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" alt="Python"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" alt="JavaScript"/>
 </p>
-<p align="center">Java • Python • JavaScript • SQL</p>
+<p align="center">Java &nbsp;&nbsp; Python &nbsp;&nbsp; JavaScript &nbsp;&nbsp; SQL</p>
 
 <h3 align="center">Frontend Development</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,ts,tailwind" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" alt="HTML5"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" alt="CSS3"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="45" alt="React"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="45" alt="TypeScript"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="45" alt="Tailwind CSS"/>
 </p>
-<p align="center">HTML5 • CSS3 • React • TypeScript • Tailwind CSS</p>
+<p align="center">HTML5 &nbsp; CSS3 &nbsp; React &nbsp; TypeScript &nbsp; Tailwind CSS</p>
 
 <h3 align="center">Backend Development</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,fastapi" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="45" alt="Spring Boot"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="45" alt="FastAPI"/>
 </p>
-<p align="center">Spring Boot • FastAPI</p>
+<p align="center">Spring Boot &nbsp;&nbsp; FastAPI</p>
 
 <h3 align="center">Databases</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="45" alt="MySQL"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="45" alt="PostgreSQL"/>
 </p>
-<p align="center">MySQL • PostgreSQL</p>
-
-<h3 align="center">AI & Machine Learning</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" height="45"/>
-</p>
-<p align="center">Artificial Intelligence • Machine Learning • Generative AI • RAG</p>
+<p align="center">MySQL &nbsp;&nbsp; PostgreSQL</p>
 
 <h3 align="center">Development Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" alt="Git"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" alt="GitHub"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="45" alt="Docker"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="45" alt="VS Code"/>
 </p>
-<p align="center">Git • GitHub • Docker • VS Code</p>
-
----
-
----
-
-
----
+<p align="center">Git &nbsp;&nbsp; GitHub &nbsp;&nbsp; Docker &nbsp;&nbsp; VS Code</p>
 
 ---
 
