@@ -1,1 +1,37 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF6F0"/>
+      <stop offset="55%" stop-color="#F3E4E3"/>
+      <stop offset="100%" stop-color="#FAF6F0"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D5A6AA"/>
+      <stop offset="100%" stop-color="#B9828D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="1030" cy="75" r="115" fill="#D5A6AA" opacity=".15">
+    <animate attributeName="r" values="105;120;105" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1080" cy="290" r="75" fill="#B9828D" opacity=".12">
+    <animate attributeName="cy" values="290;270;290" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M820 0 Q900 130 820 360" fill="none" stroke="#D5A6AA" stroke-width="2" opacity=".5"/>
+  <path d="M870 0 Q950 130 870 360" fill="none" stroke="#B9828D" stroke-width="1.5" opacity=".4"/>
+  <g fill="#B9828D" opacity=".7">
+    <circle cx="960" cy="95" r="4"/>
+    <circle cx="1110" cy="145" r="3"/>
+    <circle cx="1010" cy="245" r="5"/>
+    <circle cx="890" cy="285" r="3"/>
+  </g>
+  <text x="90" y="112" fill="#66505F" font-family="Georgia,serif" font-size="27" letter-spacing="5">HELLO, I'M</text>
+  <text x="85" y="190" fill="#493846" font-family="Georgia,serif" font-size="67" font-weight="bold">ARASI IRINI</text>
+  <rect x="90" y="216" width="300" height="4" rx="2" fill="url(#line)">
+    <animate attributeName="width" values="100;300;100" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="90" y="265" fill="#66505F" font-family="Arial,sans-serif" font-size="23" letter-spacing="2">AI &amp; ML STUDENT  ·  FULL-STACK DEVELOPER</text>
+  <text x="90" y="310" fill="#B9828D" font-family="Georgia,serif" font-size="18" font-style="italic">Exploring ideas. Building possibilities.</text>
+  <text x="1090" y="325" fill="#66505F" font-family="Georgia,serif" font-size="15" text-anchor="middle">✦</text>
+</svg>
