@@ -154,13 +154,13 @@ An AI-based safety monitoring research project focused on identifying potential 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F3E4E3?style=flat-square&logo=postgresql&logoColor=493846)
 
 
+
 **AI & Machine Learning**
 
-![AI](https://img.shields.io/badge/Artificial_Intelligence-D5A6AA?style=flat-square&logo=ibm&logoColor=493846)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-F3E4E3?style=flat-square&logo=scikitlearn&logoColor=493846)
-![Generative AI](https://img.shields.io/badge/Generative_AI-D5A6AA?style=flat-square&logo=openai&logoColor=493846)
-![RAG](https://img.shields.io/badge/RAG-F3E4E3?style=flat-square&logo=ibm&logoColor=493846)
-
+![AI](https://img.shields.io/badge/🧠_Artificial_Intelligence-D5A6AA?style=flat-square&labelColor=D5A6AA&color=D5A6AA)
+![ML](https://img.shields.io/badge/⚙️_Machine_Learning-F3E4E3?style=flat-square&labelColor=F3E4E3&color=F3E4E3)
+![GenAI](https://img.shields.io/badge/✨_Generative_AI-D5A6AA?style=flat-square&labelColor=D5A6AA&color=D5A6AA)
+![RAG](https://img.shields.io/badge/🔎_RAG-F3E4E3?style=flat-square&labelColor=F3E4E3&color=F3E4E3)
 
 **Development Tools**
 
