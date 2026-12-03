@@ -126,47 +126,46 @@ An AI-based safety monitoring research project focused on identifying potential 
 
 
 
+
 ## 05. TECHNICAL SKILLS
 
-**Programming Languages**
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js" height="45"/>
+</p>
+<p align="center">Java • Python • JavaScript • SQL</p>
 
-![Java](https://img.shields.io/badge/Java-D5A6AA?style=flat-square&logo=openjdk&logoColor=493846)
-![Python](https://img.shields.io/badge/Python-F3E4E3?style=flat-square&logo=python&logoColor=493846)
-![JavaScript](https://img.shields.io/badge/JavaScript-D5A6AA?style=flat-square&logo=javascript&logoColor=493846)
-![SQL](https://img.shields.io/badge/SQL-F3E4E3?style=flat-square&logo=mysql&logoColor=493846)
+<h3 align="center">Frontend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,ts,tailwind" height="45"/>
+</p>
+<p align="center">HTML5 • CSS3 • React • TypeScript • Tailwind CSS</p>
 
-**Frontend Development**
+<h3 align="center">Backend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,fastapi" height="45"/>
+</p>
+<p align="center">Spring Boot • FastAPI</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-D5A6AA?style=flat-square&logo=html5&logoColor=493846)
-![CSS3](https://img.shields.io/badge/CSS3-F3E4E3?style=flat-square&logo=css3&logoColor=493846)
-![React](https://img.shields.io/badge/React-D5A6AA?style=flat-square&logo=react&logoColor=493846)
-![TypeScript](https://img.shields.io/badge/TypeScript-F3E4E3?style=flat-square&logo=typescript&logoColor=493846)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-D5A6AA?style=flat-square&logo=tailwindcss&logoColor=493846)
+<h3 align="center">Databases</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" height="45"/>
+</p>
+<p align="center">MySQL • PostgreSQL</p>
 
-**Backend Development**
+<h3 align="center">AI & Machine Learning</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" height="45"/>
+</p>
+<p align="center">Artificial Intelligence • Machine Learning • Generative AI • RAG</p>
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-F3E4E3?style=flat-square&logo=springboot&logoColor=493846)
-![FastAPI](https://img.shields.io/badge/FastAPI-D5A6AA?style=flat-square&logo=fastapi&logoColor=493846)
+<h3 align="center">Development Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" height="45"/>
+</p>
+<p align="center">Git • GitHub • Docker • VS Code</p>
 
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-D5A6AA?style=flat-square&logo=mysql&logoColor=493846)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F3E4E3?style=flat-square&logo=postgresql&logoColor=493846)
-
-
-
-**AI & Machine Learning**
-
-![AI](https://img.shields.io/badge/🧠_Artificial_Intelligence-D5A6AA?style=flat-square&labelColor=D5A6AA&color=D5A6AA)
-![ML](https://img.shields.io/badge/⚙️_Machine_Learning-F3E4E3?style=flat-square&labelColor=F3E4E3&color=F3E4E3)
-![GenAI](https://img.shields.io/badge/✨_Generative_AI-D5A6AA?style=flat-square&labelColor=D5A6AA&color=D5A6AA)
-![RAG](https://img.shields.io/badge/🔎_RAG-F3E4E3?style=flat-square&labelColor=F3E4E3&color=F3E4E3)
-
-**Development Tools**
-
-![Git](https://img.shields.io/badge/Git-D5A6AA?style=flat-square&logo=git&logoColor=493846)
-![GitHub](https://img.shields.io/badge/GitHub-F3E4E3?style=flat-square&logo=github&logoColor=493846)
-![Docker](https://img.shields.io/badge/Docker-D5A6AA?style=flat-square&logo=docker&logoColor=493846)
+---
 
 ---
 
