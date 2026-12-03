@@ -125,6 +125,7 @@ An AI-based safety monitoring research project focused on identifying potential 
 ---
 
 
+
 ## 05. TECHNICAL SKILLS
 
 **Programming Languages**
@@ -154,16 +155,19 @@ An AI-based safety monitoring research project focused on identifying potential 
 
 **AI & Machine Learning**
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-F3E4E3?style=flat-square&logoColor=493846)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-D5A6AA?style=flat-square&logoColor=493846)
-![Generative AI](https://img.shields.io/badge/Generative_AI-F3E4E3?style=flat-square&logoColor=493846)
-![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-D5A6AA?style=flat-square&logoColor=493846)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-F3E4E3?style=flat-square&logo=googlecolab&logoColor=493846)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-D5A6AA?style=flat-square&logo=scikitlearn&logoColor=493846)
+![Generative AI](https://img.shields.io/badge/Generative_AI-F3E4E3?style=flat-square&logo=openai&logoColor=493846)
+![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-D5A6AA?style=flat-square&logo=langchain&logoColor=493846)
 
 **Development Tools**
 
 ![Git](https://img.shields.io/badge/Git-D5A6AA?style=flat-square&logo=git&logoColor=493846)
 ![GitHub](https://img.shields.io/badge/GitHub-F3E4E3?style=flat-square&logo=github&logoColor=493846)
 ![Docker](https://img.shields.io/badge/Docker-D5A6AA?style=flat-square&logo=docker&logoColor=493846)
+
+---
+
 
 ---
 
