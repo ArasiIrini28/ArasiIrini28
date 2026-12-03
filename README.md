@@ -153,12 +153,14 @@ An AI-based safety monitoring research project focused on identifying potential 
 ![MySQL](https://img.shields.io/badge/MySQL-D5A6AA?style=flat-square&logo=mysql&logoColor=493846)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F3E4E3?style=flat-square&logo=postgresql&logoColor=493846)
 
+
 **AI & Machine Learning**
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-F3E4E3?style=flat-square&logo=googlecolab&logoColor=493846)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-D5A6AA?style=flat-square&logo=scikitlearn&logoColor=493846)
-![Generative AI](https://img.shields.io/badge/Generative_AI-F3E4E3?style=flat-square&logo=openai&logoColor=493846)
-![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-D5A6AA?style=flat-square&logo=langchain&logoColor=493846)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-D5A6AA?style=flat-square&logo=ibm&logoColor=493846)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F3E4E3?style=flat-square&logo=scikitlearn&logoColor=493846)
+![Generative AI](https://img.shields.io/badge/Generative_AI-D5A6AA?style=flat-square&logo=openai&logoColor=493846)
+![RAG](https://img.shields.io/badge/RAG-F3E4E3?style=flat-square&logo=ibm&logoColor=493846)
+
 
 **Development Tools**
 
